@@ -1,0 +1,2 @@
+agregar tabla de símbolos en la interfaz
+hacerlo por partes para poder depurar
